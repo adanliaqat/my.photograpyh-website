@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lens Studio | Photography</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+:root{
+--primary:#ff6b35;
+--secondary:#ff9f1c;
+--dark:#0f172a;
+--card:#1e293b;
+}
+
+body{
+background:var(--dark);
+color:white;
+overflow-x:hidden;
+}
+
+section{
+padding:90px 8%;
+}
+
+.title{
+text-align:center;
+font-size:42px;
+margin-bottom:45px;
+}
+
+.title span{
+color:var(--secondary);
+}
+
+/* Navbar */
+
+header{
+position:fixed;
+top:0;
+width:100%;
+background:rgba(15,23,42,.85);
+backdrop-filter:blur(15px);
+z-index:1000;
+}
+
+nav{
+max-width:1200px;
+margin:auto;
+padding:18px 5%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.logo{
+font-size:28px;
+font-weight:700;
+color:var(--secondary);
+}
+
+nav ul{
+display:flex;
+gap:25px;
+list-style:none;
+}
+
+nav ul li a{
+text-decoration:none;
+color:white;
+}
+
+.hero{
+height:100vh;
+background:
+linear-gradient(rgba(0,0,0,.55),
+rgba(0,0,0,.55)),
+url('https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=1600&q=80');
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:20px;
+}
+
+.hero h1{
+font-size:68px;
+margin:15px 0;
+}
+
+.hero span{
+color:var(--secondary);
+letter-spacing:3px;
+}
+
+.hero p{
+max-width:700px;
+margin:0 auto 25px;
+color:#ddd;
+}
+
+.btn{
+display:inline-block;
+padding:14px 32px;
+border-radius:50px;
+background:linear-gradient(135deg,var(--primary),var(--secondary));
+color:white;
+text-decoration:none;
+}
+
+.about{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+align-items:center;
+}
+
+.about img{
+width:100%;
+height:500px;
+object-fit:cover;
+border-radius:20px;
+box-shadow:0 20px 50px rgba(0,0,0,.4);
+}
+
+.about p{
+line-height:1.8;
+color:#cbd5e1;
+}.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+}
+
+.card,
+.stat,
+.review{
+background:var(--card);
+padding:30px;
+border-radius:20px;
+transition:.3s;
+}
+
+.card:hover,
+.stat:hover,
+.review:hover{
+transform:translateY(-8px);
+}
+
+.card h3,
+.stat h2,
+.review h4{
+color:var(--secondary);
+}
+
+.stat{
+text-align:center;
+}
+
+.stat h2{
+font-size:48px;
+margin-bottom:10px;
+}
+
+/* Gallery */
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:20px;
+}
+
+.gallery img{
+width:100%;
+height:320px;
+object-fit:cover;
+border-radius:20px;
+transition:.4s;
+}
+
+.gallery img:hover{
+transform:scale(1.05);
+}
+
+/* Reviews */
+
+.review p{
+color:#cbd5e1;
+line-height:1.8;
+margin-bottom:15px;
+}
+
+/* Contact */
+
+form{
+max-width:700px;
+margin:auto;
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+input,
+textarea{
+padding:15px;
+border:none;
+outline:none;
+background:var(--card);
+border-radius:10px;
+color:white;
+}
+
+textarea{
+height:180px;
+resize:none;
+}
+
+button{
+border:none;
+cursor:pointer;
+}
+
+/* Footer */
+
+footer{
+background:#020617;
+padding:25px;
+text-align:center;
+color:#94a3b8;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+nav{
+flex-direction:column;
+gap:12px;
+}
+
+nav ul{
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.hero h1{
+font-size:42px;
+}
+
+.title{
+font-size:32px;
+}
+
+.about img{
+height:350px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<nav>
+
+<div class="logo">
+Lens Studio
+</div>
+
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#gallery">Gallery</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+</nav>
+</header>
+
+<section class="hero" id="home">
+
+<div>
+
+<span>PROFESSIONAL PHOTOGRAPHY</span>
+
+<h1>
+Capturing Moments That Last Forever
+</h1>
+
+<p>
+Wedding, Fashion, Nature and Commercial Photography with cinematic storytelling and premium quality.
+</p>
+
+<a href="#gallery" class="btn">
+Explore Portfolio
+</a>
+
+</div>
+
+</section>
+
+<section id="about">
+
+<h2 class="title">
+About <span>Us</span>
+</h2>
+
+<div class="about">
+
+<img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=1200&q=80">
+
+<div>
+
+<h2>Capturing Stories Through the Lens</h2>
+
+<br>
+
+<p>
+At Lens Studio, photography is more than taking pictures—it's about preserving emotions, stories and unforgettable moments.
+</p>
+
+<br>
+
+<p>
+We specialize in wedding, fashion, portrait and commercial photography using professional equipment and creative techniques.
+</p>
+
+</div>
+
+</div>
+
+</section><section id="services">
+
+<h2 class="title">
+Our <span>Services</span>
+</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Wedding Photography</h3>
+<p>Capture your special day beautifully with cinematic photography.</p>
+</div>
+
+<div class="card">
+<h3>Fashion Photography</h3>
+<p>Professional model portfolio and fashion shoots.</p>
+</div>
+
+<div class="card">
+<h3>Commercial Shoots</h3>
+<p>Premium branding and product photography solutions.</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">
+Our <span>Achievements</span>
+</h2>
+
+<div class="grid">
+
+<div class="stat">
+<h2>500+</h2>
+<p>Projects</p>
+</div>
+
+<div class="stat">
+<h2>300+</h2>
+<p>Clients</p>
+</div>
+
+<div class="stat">
+<h2>10+</h2>
+<p>Years Experience</p>
+</div>
+
+<div class="stat">
+<h2>50+</h2>
+<p>Awards</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="gallery">
+
+<h2 class="title">
+Photo <span>Gallery</span>
+</h2>
+
+<div class="gallery">
+
+<img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=900&q=80">
+
+<img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=900&q=80">
+
+<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80">
+
+<img src="https://images.unsplash.com/photo-1504208434309-cb69f4fe52b0?auto=format&fit=crop&w=900&q=80">
+
+<img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=900&q=80">
+
+<img src="https://images.unsplash.com/photo-1487412912498-0447578fcca8?auto=format&fit=crop&w=900&q=80">
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">
+Client <span>Reviews</span>
+</h2>
+
+<div class="grid">
+
+<div class="review">
+<p>Amazing work! The photos exceeded our expectations.</p>
+<h4>Sarah Khan</h4>
+</div>
+
+<div class="review">
+<p>Professional team and outstanding quality.</p>
+<h4>Ali Ahmed</h4>
+</div>
+
+<div class="review">
+<p>Highly recommended for weddings and events.</p>
+<h4>Hina Malik</h4>
+</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2 class="title">
+Contact <span>Us</span>
+</h2>
+
+<form>
+
+<input type="text" placeholder="Your Name">
+
+<input type="email" placeholder="Your Email">
+
+<textarea placeholder="Write Your Message"></textarea>
+
+<button class="btn">
+Send Message
+</button>
+
+</form>
+
+</section>
+
+<footer>
+© 2026 Lens Studio Photography. All Rights Reserved.
+</footer>
+
+</body>
+</html>
